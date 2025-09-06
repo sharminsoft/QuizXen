@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/dialog_custom_progress.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_progress_dialog"
+    android:backgroundTint="@color/my_primary_dark"
+    android:padding="32dp"
+    android:gravity="center">
+
+    <!-- Animated Quiz Icon Container -->
+    <RelativeLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginBottom="24dp">
+
+        <!-- Background Circle -->
+        <View
+            android:id="@+id/backgroundCircle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_progress_circle"
+            android:layout_centerInParent="true" />
+
+        <!-- Quiz Icon -->
+        <ImageView
+            android:id="@+id/quizIcon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_quiz_brain"
+            android:layout_centerInParent="true"
+            app:tint="#FFFFFF" />
+
+        <!-- Rotating Progress Ring -->
+        <ProgressBar
+            android:id="@+id/progressRing"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/progress_ring_animation"
+            android:layout_centerInParent="true" />
+    </RelativeLayout>
+
+    <!-- Title Text -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Generating Quiz"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/my_primary_white"
+        android:layout_marginBottom="8dp"
+        android:textAlignment="center" />
+
+    <!-- Status Text -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Creating amazing questions for you..."
+        android:textSize="14sp"
+        android:textColor="@color/my_primary_blue"
+        android:textAlignment="center"
+        android:layout_marginBottom="20dp"
+        android:lineSpacingExtra="2dp" />
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/horizontalProgress"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_marginBottom="12dp"
+        android:progressDrawable="@drawable/progress_bar_custom"
+        android:progress="0"
+        android:max="100"
+        style="?android:attr/progressBarStyleHorizontal" />
+
+    <!-- Progress Percentage -->
+    <TextView
+        android:id="@+id/progressText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0%"
+        android:textSize="12sp"
+        android:textColor="@color/my_primary_blue"
+        android:textStyle="bold" />
+
+    <!-- Animated Dots -->
+    <LinearLayout
+        android:id="@+id/dotsContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/bg_progress_dot" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/bg_progress_dot" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/bg_progress_dot" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">QuizXen</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <!-- Replace with your actual Web Client ID from Firebase Console -->
+    <string name="default_web_client_id">140786552080-sh947otr083iqqol4qk48sjbd1fco9f0.apps.googleusercontent.com</string>
+
+    <!-- Authentication Messages -->
+    <string name="signup_success">Account created successfully!</string>
+    <string name="signup_failed">Failed to create account</string>
+    <string name="google_signin_failed">Google sign in failed</string>
+
+    <!-- Validation Messages -->
+    <string name="username_required">Username is required</string>
+    <string name="username_too_short">Username must be at least 3 characters</string>
+    <string name="email_required">Email is required</string>
+    <string name="invalid_email">Please enter a valid email address</string>
+    <string name="password_required">Password is required</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+
+    <!-- UI Text -->
+    <string name="creating_account">Creating Account...</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="have_account">Have account? </string>
+    <string name="sign_in">Sign In</string>
+    <string name="remember_me">Remember me next time</string>
+    <string name="language">Language</string>
+</resources>

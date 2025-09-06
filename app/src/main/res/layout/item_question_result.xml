@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/my_primary_light"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Question Header with Favorite Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <View
+                android:id="@+id/correctIndicator"
+                android:layout_width="4dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="8dp"
+                android:background="@android:color/holo_green_light" />
+
+            <TextView
+                android:id="@+id/questionText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Question text here"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/my_primary_white" />
+
+            <ImageView
+                android:id="@+id/favoriteButton"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_favorite_border"
+                android:padding="4dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Add to favorites"
+                app:tint="@color/my_primary_white" />
+
+        </LinearLayout>
+
+
+
+
+
+        <!-- Options -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/optionA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A. Dhaka"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:padding="8dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/option_background" />
+
+            <TextView
+                android:id="@+id/optionB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="B. Chittagong"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:padding="8dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/option_background" />
+
+            <TextView
+                android:id="@+id/optionC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="C. Sylhet"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:padding="8dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/option_background" />
+
+            <TextView
+                android:id="@+id/optionD"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="D. Rajshahi"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:padding="8dp"
+                android:background="@drawable/option_background" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

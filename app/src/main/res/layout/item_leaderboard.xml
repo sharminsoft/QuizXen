@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="12dp"
+    android:background="@color/my_primary_light">
+
+    <TextView
+        android:id="@+id/tv_rank"
+        android:layout_width="30dp"
+        android:layout_height="wrap_content"
+        android:text="4"
+        android:textColor="@color/my_primary_white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/img_profile"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/profile_placeholder"
+        android:background="@drawable/circular_background_small"
+        android:scaleType="centerCrop"
+        android:layout_marginStart="15dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="15dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Smith Carol"
+            android:textColor="@color/my_primary_white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:maxLines="1" />
+
+        <!-- Optional: Ranking Level (can be made visible in adapter) -->
+        <TextView
+            android:id="@+id/tv_ranking_level"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Novice"
+            android:textSize="10sp"
+            android:textColor="@color/text_gray"
+            android:visibility="gone" />
+
+        <!-- Optional: Additional Stats (can be made visible in adapter) -->
+        <TextView
+            android:id="@+id/tv_stats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Quiz: 20 | Accuracy: 75%"
+            android:textSize="10sp"
+            android:textColor="@color/text_gray"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="91.736"
+        android:textColor="@color/my_primary_blue"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

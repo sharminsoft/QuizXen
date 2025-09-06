@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- shimmer_leaderboard_skeleton.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/my_primary_dark"
+    android:orientation="vertical"
+    tools:context=".Fragments.LeaderBoardFragment">
+
+    <!-- Header Skeleton -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        android:padding="5dp"
+        android:gravity="center">
+
+        <View
+            android:layout_width="140dp"
+            android:layout_height="24dp"
+            android:background="@drawable/shimmer_placeholder" />
+
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/my_primary_dark"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Top 3 Podium Shimmer Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@color/my_primary_dark"
+                android:paddingBottom="20dp">
+
+                <!-- Top 3 Users Shimmer Layout -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:paddingHorizontal="20dp">
+
+                    <!-- 2nd Place Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_marginTop="40dp">
+
+                        <!-- Profile Image Shimmer -->
+                        <View
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <!-- Position Badge Shimmer -->
+                        <View
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:background="@drawable/shimmer_circle_placeholder"
+                            android:layout_marginTop="-10dp" />
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="85dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder"
+                            android:layout_marginTop="8dp" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="55dp"
+                            android:layout_height="12dp"
+                            android:background="@drawable/shimmer_placeholder"
+                            android:layout_marginTop="4dp" />
+
+                    </LinearLayout>
+
+                    <!-- 1st Place (Winner) Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+
+                        <!-- Crown Shimmer -->
+                        <View
+                            android:layout_width="50dp"
+                            android:layout_height="40dp"
+                            android:background="@drawable/shimmer_placeholder"
+                            android:layout_marginBottom="8dp" />
+
+                        <!-- Winner Profile Image Shimmer -->
+                        <View
+                            android:layout_width="100dp"
+                            android:layout_height="100dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <!-- Winner Position Badge Shimmer -->
+                        <View
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:background="@drawable/shimmer_circle_placeholder"
+                            android:layout_marginTop="-15dp" />
+
+                        <!-- Winner Name Shimmer -->
+                        <View
+                            android:layout_width="100dp"
+                            android:layout_height="18dp"
+                            android:background="@drawable/shimmer_placeholder"
+                            android:layout_marginTop="12dp" />
+
+                        <!-- Winner Score Shimmer -->
+                        <View
+                            android:layout_width="70dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder"
+                            android:layout_marginTop="4dp" />
+
+                    </LinearLayout>
+
+                    <!-- 3rd Place Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_marginTop="40dp">
+
+                        <!-- Profile Image Shimmer -->
+                        <View
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <!-- Position Badge Shimmer -->
+                        <View
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:background="@drawable/shimmer_circle_placeholder"
+                            android:layout_marginTop="-10dp" />
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="60dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder"
+                            android:layout_marginTop="8dp" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="50dp"
+                            android:layout_height="12dp"
+                            android:background="@drawable/shimmer_placeholder"
+                            android:layout_marginTop="4dp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Rest of the Leaderboard Shimmer -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:background="@drawable/shimmer_card_background"
+                android:paddingTop="20dp"
+                android:paddingHorizontal="20dp">
+
+                <!-- Leaderboard Item 1 Shimmer -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <!-- Position Number Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="18dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                    <!-- Profile Image Shimmer -->
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_marginStart="16dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <!-- User Details Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="120dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="80dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Trophy/Medal Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                </LinearLayout>
+
+                <!-- Leaderboard Item 2 Shimmer -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <!-- Position Number Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="18dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                    <!-- Profile Image Shimmer -->
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_marginStart="16dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <!-- User Details Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="95dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="70dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Trophy/Medal Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                </LinearLayout>
+
+                <!-- Leaderboard Item 3 Shimmer -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <!-- Position Number Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="18dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                    <!-- Profile Image Shimmer -->
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_marginStart="16dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <!-- User Details Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="140dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="85dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Trophy/Medal Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                </LinearLayout>
+
+                <!-- Leaderboard Item 4 Shimmer -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <!-- Position Number Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="18dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                    <!-- Profile Image Shimmer -->
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_marginStart="16dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <!-- User Details Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="110dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="65dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Trophy/Medal Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                </LinearLayout>
+
+                <!-- Leaderboard Item 5 Shimmer -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <!-- Position Number Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="18dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                    <!-- Profile Image Shimmer -->
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_marginStart="16dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <!-- User Details Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="100dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="75dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Trophy/Medal Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                </LinearLayout>
+
+                <!-- Leaderboard Item 6 Shimmer -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <!-- Position Number Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="18dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                    <!-- Profile Image Shimmer -->
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="45dp"
+                        android:layout_marginStart="16dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <!-- User Details Shimmer -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <!-- Name Shimmer -->
+                        <View
+                            android:layout_width="130dp"
+                            android:layout_height="16dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <!-- Score Shimmer -->
+                        <View
+                            android:layout_width="60dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Trophy/Medal Shimmer -->
+                    <View
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

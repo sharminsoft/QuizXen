@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/my_primary_dark"
+    tools:context=".Fragments.QuizBootFragment">
+
+
+    <LinearLayout
+        android:id="@+id/quiz_boot_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="visible"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/my_primary_white"
+            android:text="Quiz Boot"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="8dp"
+            android:padding="5dp"
+            android:gravity="center"
+            />
+
+        <!-- Form Content -->
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardElevation="8dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginBottom="8dp"
+                    app:cardBackgroundColor="@color/my_primary_light"
+                    app:cardCornerRadius="24dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="24dp"
+                        android:paddingTop="60dp">
+
+                        <!-- Subject Input -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:hint="Subject"
+                            style="@style/CustomTextInputLayoutStyle">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/et_subject"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="text"
+                                style="@style/CustomEditTextStyle" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Prompt Input -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:hint="Prompt. Describe shortly about your question."
+                            style="@style/CustomTextInputLayoutStyle">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/et_prompt"
+                                android:layout_width="match_parent"
+                                android:layout_height="120dp"
+                                android:inputType="textMultiLine"
+                                android:gravity="top"
+                                android:minLines="4"
+                                style="@style/CustomEditTextStyle" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:weightSum="2">
+
+                            <!-- Difficulty Dropdown -->
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginBottom="16dp"
+                                android:layout_weight="1"
+                                android:hint="Difficulty"
+                                style="@style/CustomTextInputLayoutDropdownStyle">
+
+                                <AutoCompleteTextView
+                                    android:id="@+id/spinner_difficulty"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="none"
+                                    android:focusable="false"
+                                    android:clickable="true"
+                                    style="@style/CustomAutoCompleteTextViewStyle" />
+
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <!-- Language Dropdown -->
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginBottom="16dp"
+                                android:layout_weight="1"
+                                android:hint="Language"
+                                style="@style/CustomTextInputLayoutDropdownStyle">
+
+                                <AutoCompleteTextView
+                                    android:id="@+id/spinner_language"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="none"
+                                    android:focusable="false"
+                                    android:clickable="true"
+                                    style="@style/CustomAutoCompleteTextViewStyle" />
+
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                        </LinearLayout>
+
+                        <!-- Generate Quiz Button -->
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_generate_quiz"
+                            android:layout_width="match_parent"
+                            android:layout_height="56dp"
+                            android:layout_marginTop="8dp"
+                            android:text="Generate Quiz"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/my_primary_white"
+                            app:backgroundTint="@color/my_primary_dark"
+                            app:cornerRadius="16dp"
+                            app:elevation="6dp"
+                            app:rippleColor="@color/my_primary_white"
+                            style="@style/Widget.MaterialComponents.Button" />
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <!-- Previous Quizzes Section -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Previous Quizzes"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/my_primary_white"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- History Quiz Item -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_previous_generated_quizzes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:clipToPadding="false"
+                    android:paddingBottom="8dp" />
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+    <!-- Shimmer Overlay -->
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/shimmer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+    <include layout="@layout/shimmer_quiz_boot" />
+
+    </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+
+</LinearLayout>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:textColor="@color/my_primary_dark"
+    android:orientation="vertical"
+    android:background="@color/my_primary_dark"
+    tools:context=".Fragments.LeaderBoardFragment">
+
+    <LinearLayout
+        android:id="@+id/leaderboard_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="visible"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/my_primary_white"
+            android:text="Leaderboard"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="8dp"
+            android:padding="5dp"
+            android:gravity="center"
+            />
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/my_primary_dark"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                >
+
+
+                <!-- Top 3 Podium Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@color/my_primary_dark"
+                    android:paddingBottom="20dp">
+
+                    <!-- Top 3 Users Layout -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:paddingHorizontal="20dp">
+
+                        <!-- 2nd Place -->
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:layout_marginTop="40dp">
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/img_second_place"
+                                android:layout_width="80dp"
+                                android:layout_height="80dp"
+                                android:src="@drawable/profile_placeholder"
+                                android:background="@drawable/circular_background"
+                                android:scaleType="centerCrop" />
+
+                            <TextView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:textAlignment="center"
+                                android:text="2"
+                                android:textSize="15sp"
+                                android:background="@drawable/circular_background"
+                                android:backgroundTint="@color/crown_gold"
+                                android:textColor="@color/primary_dark"
+                                android:layout_marginTop="-10dp"
+                                />
+
+                            <TextView
+                                android:id="@+id/tv_second_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Lennart Niva"
+                                android:textColor="@android:color/white"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:layout_marginTop="8dp"
+                                android:gravity="center" />
+
+                            <TextView
+                                android:id="@+id/tv_second_score"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="120.774"
+                                android:textColor="@android:color/white"
+                                android:textSize="12sp"
+                                android:layout_marginTop="4dp" />
+
+                        </LinearLayout>
+
+                        <!-- 1st Place (Winner) -->
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:gravity="center">
+
+                            <!-- Crown -->
+                            <ImageView
+                                android:layout_width="50dp"
+                                android:layout_height="40dp"
+                                android:src="@drawable/crown_icon"
+                                android:scaleType="centerCrop"
+                                android:layout_marginBottom="8dp" />
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/img_first_place"
+                                android:layout_width="100dp"
+                                android:layout_height="100dp"
+                                android:src="@drawable/profile_placeholder"
+                                app:civ_border_color="@color/crown_gold"
+                                app:civ_border_width="2dp"
+                                android:background="@drawable/circular_background_winner"
+                                android:scaleType="centerCrop" />
+
+                            <TextView
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:textAlignment="center"
+                                android:text="1"
+                                android:textSize="20sp"
+                                android:gravity="center"
+                                android:background="@drawable/circular_background"
+                                android:backgroundTint="@color/crown_gold"
+                                android:textColor="@color/primary_dark"
+                                android:layout_marginTop="-15dp"
+                                />
+
+                            <TextView
+                                android:id="@+id/tv_first_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="David James"
+                                android:textColor="@android:color/white"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:layout_marginTop="12dp"
+                                android:gravity="center" />
+
+                            <TextView
+                                android:id="@+id/tv_first_score"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="145.093"
+                                android:textColor="@android:color/white"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:layout_marginTop="4dp" />
+
+                        </LinearLayout>
+
+                        <!-- 3rd Place -->
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:layout_marginTop="40dp">
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/img_third_place"
+                                android:layout_width="80dp"
+                                android:layout_height="80dp"
+                                android:src="@drawable/profile_placeholder"
+                                android:background="@drawable/circular_background"
+                                android:scaleType="centerCrop" />
+
+                            <TextView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:textAlignment="center"
+                                android:text="3"
+                                android:textSize="15sp"
+                                android:background="@drawable/circular_background"
+                                android:backgroundTint="@color/crown_gold"
+                                android:textColor="@color/primary_dark"
+                                android:layout_marginTop="-10dp"
+                                />
+
+                            <TextView
+                                android:id="@+id/tv_third_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Peter"
+                                android:textColor="@android:color/white"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:layout_marginTop="8dp"
+                                android:gravity="center" />
+
+                            <TextView
+                                android:id="@+id/tv_third_score"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="95.876"
+                                android:textColor="@android:color/white"
+                                android:textSize="12sp"
+                                android:layout_marginTop="4dp" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Rest of the Leaderboard with RecyclerView -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:background="@drawable/rounded_top_background"
+                    android:backgroundTint="@color/my_primary_light"
+                    android:paddingTop="20dp">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recycler_leaderboard"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:paddingHorizontal="20dp"
+                        android:clipToPadding="false"
+
+                        />
+
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+
+    <!-- Shimmer Overlay -->
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/shimmer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <include layout="@layout/fragment_leaderboard_shimmer" />
+
+    </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+</LinearLayout>

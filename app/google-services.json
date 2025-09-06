@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "140786552080",
+    "project_id": "quizxen",
+    "storage_bucket": "quizxen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140786552080:android:cf0428d8aa16864788e995",
+        "android_client_info": {
+          "package_name": "com.suitexen.quizxen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "140786552080-m69lm4k1jcpouneqni7rcjnpm1j5qn5h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.suitexen.quizxen",
+            "certificate_hash": "0678b71bafe2b55444835ac9008b64b691cb7c66"
+          }
+        },
+        {
+          "client_id": "140786552080-sh947otr083iqqol4qk48sjbd1fco9f0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR4NRUM-WUpFI8z5Gi8qTJ4RgR6amttu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "140786552080-sh947otr083iqqol4qk48sjbd1fco9f0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

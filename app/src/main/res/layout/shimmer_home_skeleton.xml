@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- shimmer_home_skeleton.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/my_primary_dark"
+    android:orientation="vertical">
+
+    <!-- User Greeting Section Skeleton -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Greeting Text Skeleton -->
+            <View
+                android:layout_width="180dp"
+                android:layout_height="22dp"
+                android:layout_marginEnd="100dp"
+                android:background="@drawable/shimmer_placeholder" />
+
+            <!-- Sub Greeting Text Skeleton -->
+            <View
+                android:layout_width="140dp"
+                android:layout_height="14dp"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/shimmer_placeholder" />
+
+        </LinearLayout>
+
+        <!-- User Avatar Skeleton -->
+        <View
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/shimmer_circle_placeholder" />
+
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header Card Skeleton -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/shimmer_card_background"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- Stats Section Skeleton -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Level Card Skeleton -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <!-- Trophy Icon Skeleton -->
+                        <View
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:orientation="vertical">
+
+                            <!-- Level Label Skeleton -->
+                            <View
+                                android:layout_width="40dp"
+                                android:layout_height="14dp"
+                                android:background="@drawable/shimmer_placeholder" />
+
+                            <!-- Level Value Skeleton -->
+                            <View
+                                android:layout_width="20dp"
+                                android:layout_height="18dp"
+                                android:layout_marginTop="4dp"
+                                android:background="@drawable/shimmer_placeholder" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- Points Card Skeleton -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <!-- Star Icon Skeleton -->
+                        <View
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:orientation="vertical">
+
+                            <!-- Points Label Skeleton -->
+                            <View
+                                android:layout_width="50dp"
+                                android:layout_height="14dp"
+                                android:background="@drawable/shimmer_placeholder" />
+
+                            <!-- Points Value Skeleton -->
+                            <View
+                                android:layout_width="35dp"
+                                android:layout_height="18dp"
+                                android:layout_marginTop="4dp"
+                                android:background="@drawable/shimmer_placeholder" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Let's Play Section Skeleton -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:orientation="horizontal">
+
+                <!-- Let's Play Title Skeleton -->
+                <View
+                    android:layout_width="90dp"
+                    android:layout_height="18dp"
+                    android:background="@drawable/shimmer_placeholder" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <!-- See More Skeleton -->
+                <View
+                    android:layout_width="70dp"
+                    android:layout_height="14dp"
+                    android:background="@drawable/shimmer_placeholder" />
+
+            </LinearLayout>
+
+            <!-- Categories Grid Skeleton -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:orientation="vertical">
+
+                <!-- First Row of Categories -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <!-- Category Item 1 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="60dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="40dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Category Item 2 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="55dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="35dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Category Item 3 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="50dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="30dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Second Row of Categories -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <!-- Category Item 4 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="45dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="38dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Category Item 5 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="65dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="42dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Category Item 6 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="58dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="33dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Third Row of Categories -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Category Item 7 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="52dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Category Item 8 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="48dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="36dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <!-- Category Item 9 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="90dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/shimmer_card_background"
+                        android:orientation="vertical"
+                        android:padding="12dp"
+                        android:gravity="center">
+
+                        <View
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:background="@drawable/shimmer_circle_placeholder" />
+
+                        <View
+                            android:layout_width="55dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="32dp"
+                            android:layout_height="8dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Quiz History Section Skeleton -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:orientation="horizontal">
+
+                <!-- Quiz History Title Skeleton -->
+                <View
+                    android:layout_width="100dp"
+                    android:layout_height="18dp"
+                    android:background="@drawable/shimmer_placeholder" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <!-- See More Skeleton -->
+                <View
+                    android:layout_width="70dp"
+                    android:layout_height="14dp"
+                    android:background="@drawable/shimmer_placeholder" />
+
+            </LinearLayout>
+
+            <!-- Quiz History Items Skeleton -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                android:orientation="vertical">
+
+                <!-- History Item 1 Skeleton -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <View
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <View
+                            android:layout_width="140dp"
+                            android:layout_height="14dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="90dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="60dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                </LinearLayout>
+
+                <!-- History Item 2 Skeleton -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <View
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <View
+                            android:layout_width="160dp"
+                            android:layout_height="14dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="110dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="75dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                </LinearLayout>
+
+                <!-- History Item 3 Skeleton -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:background="@drawable/shimmer_card_background"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <View
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:background="@drawable/shimmer_circle_placeholder" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <View
+                            android:layout_width="130dp"
+                            android:layout_height="14dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="85dp"
+                            android:layout_height="12dp"
+                            android:layout_marginTop="4dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                        <View
+                            android:layout_width="55dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="3dp"
+                            android:background="@drawable/shimmer_placeholder" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="45dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/shimmer_placeholder" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

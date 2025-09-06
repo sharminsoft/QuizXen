@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="SplashTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_gradient_background</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <style name="CustomActiveIndicatorStyle">
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+        <item name="android:drawable">@drawable/custom_active_indicator</item>
+    </style>
+
+
+    <!-- Custom TextInputLayout style for white outline -->
+    <style name="CustomTextInputLayoutStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/my_primary_white</item>
+        <item name="hintTextColor">@color/my_primary_white</item>
+        <item name="android:textColorHint">@color/my_primary_white</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">3dp</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+        <item name="cursorColor">@color/my_primary_white</item>
+        <item name="placeholderTextColor">@color/my_primary_white</item>
+    </style>
+
+    <!-- Custom TextInputLayout style for dropdown -->
+    <style name="CustomTextInputLayoutDropdownStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxStrokeColor">@color/my_primary_white</item>
+        <item name="hintTextColor">@color/my_primary_white</item>
+        <item name="android:textColorHint">@color/my_primary_white</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">3dp</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+        <item name="endIconTint">@color/my_primary_white</item>
+        <item name="cursorColor">@color/my_primary_white</item>
+        <item name="placeholderTextColor">@color/my_primary_white</item>
+    </style>
+
+    <!-- Custom EditText style -->
+    <style name="CustomEditTextStyle" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/my_primary_white</item>
+        <item name="android:textColorHint">@color/my_primary_white</item>
+    </style>
+
+    <!-- Custom AutoCompleteTextView style -->
+    <style name="CustomAutoCompleteTextViewStyle" parent="Widget.MaterialComponents.AutoCompleteTextView.OutlinedBox">
+        <item name="android:textColor">@color/my_primary_white</item>
+        <item name="android:textColorHint">@color/my_primary_white</item>
+    </style>
+</resources>

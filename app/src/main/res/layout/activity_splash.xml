@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_gradient_background"
+    tools:context=".Activitys.SplashActivity">
+
+    <!-- Background particles/dots animation -->
+    <View
+        android:id="@+id/particle1"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:background="@drawable/particle_circle"
+        android:alpha="0.6"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="100dp"
+        android:layout_marginStart="50dp" />
+
+    <View
+        android:id="@+id/particle2"
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        android:background="@drawable/particle_circle"
+        android:alpha="0.4"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="150dp"
+        android:layout_marginEnd="80dp" />
+
+    <View
+        android:id="@+id/particle3"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:background="@drawable/particle_circle"
+        android:alpha="0.5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="200dp"
+        android:layout_marginStart="100dp" />
+
+    <View
+        android:id="@+id/particle4"
+        android:layout_width="7dp"
+        android:layout_height="7dp"
+        android:background="@drawable/particle_circle"
+        android:alpha="0.3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="180dp"
+        android:layout_marginEnd="60dp" />
+
+    <!-- Main content container -->
+    <LinearLayout
+        android:id="@+id/mainContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Logo container with shadow -->
+        <FrameLayout
+            android:id="@+id/logoContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <!-- Shadow for CardView -->
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/appLogo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="25dp"
+                app:cardElevation="2dp"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:id="@+id/appLogoImg"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/app_icon"
+                    android:scaleType="centerCrop" />
+
+            </androidx.cardview.widget.CardView>
+
+        </FrameLayout>
+
+        <!-- App name with animated letters -->
+        <LinearLayout
+            android:id="@+id/titleContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:id="@+id/letter_q"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Q"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+            <TextView
+                android:id="@+id/letter_u"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="u"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+            <TextView
+                android:id="@+id/letter_i"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="i"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+            <TextView
+                android:id="@+id/letter_z1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="z"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+            <TextView
+                android:id="@+id/letter_z2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="z"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+            <TextView
+                android:id="@+id/letter_l"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="l"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+            <TextView
+                android:id="@+id/letter_e"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="e"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+            <TextView
+                android:id="@+id/letter_s"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="s"
+                android:textSize="28sp"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:alpha="0" />
+
+        </LinearLayout>
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Challenge Your Mind"
+            android:textSize="14sp"
+            android:textColor="@color/primary_light"
+            android:textStyle="italic"
+            android:layout_marginTop="8dp"
+            android:alpha="0" />
+
+    </LinearLayout>
+
+    <!-- Loading indicator -->
+    <ProgressBar
+        android:id="@+id/loadingProgress"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="50dp"
+        android:indeterminateTint="@color/primary_dark"
+        android:alpha="0"
+        app:layout_constraintTop_toBottomOf="@id/mainContainer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
